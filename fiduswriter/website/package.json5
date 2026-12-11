@@ -1,6 +1,6 @@
 {
     dependencies: {
-        "@fiduswriter/document": "^0.3.44",
+        "@fiduswriter/document": "^0.3.45",
         "@fiduswriter/editor": "^0.2.69"
     }
 }
