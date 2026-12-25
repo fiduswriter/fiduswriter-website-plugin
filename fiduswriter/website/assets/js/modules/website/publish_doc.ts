@@ -1,5 +1,5 @@
-import {postJson} from "../common"
-import {HTMLExporter} from "../exporter/html"
+import {HTMLExporter} from "@fiduswriter/document/exporter/html/index"
+import {postJson} from "fwtoolkit"
 
 import {htmlExportTemplate} from "./templates"
 

@@ -1,4 +1,4 @@
-import {ensureCSS, getJson, setDocTitle, whenReady} from "../../common"
+import {ensureCSS, getJson, setDocTitle, staticUrl, whenReady} from "fwtoolkit"
 import {articleBodyTemplate} from "./templates"
 
 export class WebsiteArticle {
@@ -37,7 +37,7 @@ export class WebsiteArticle {
             siteName: this.siteName,
             publication: this.publication
         })
-        ensureCSS([staticUrl("css/document.css")])
+        ensureCSS([staticUrl("css/document/document.css")])
         document.body = this.dom
         setDocTitle(this.publication.title, this.app)
     }

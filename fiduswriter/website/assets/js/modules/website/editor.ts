@@ -1,5 +1,5 @@
-import {Dialog, addAlert, postJson} from "../common"
-import {COMMENT_ONLY_ROLES, READ_ONLY_ROLES} from "../editor"
+import {COMMENT_ONLY_ROLES, READ_ONLY_ROLES} from "@fiduswriter/editor"
+import {Dialog, addAlert, gettext, postJson} from "fwtoolkit"
 
 import {PublishDoc} from "./publish_doc"
 import {submitDialogTemplate} from "./templates"

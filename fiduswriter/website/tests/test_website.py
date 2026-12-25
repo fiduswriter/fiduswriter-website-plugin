@@ -124,6 +124,14 @@ class WebsiteTest(SeleniumHelper, ChannelsLiveServerTestCase):
             By.CSS_SELECTOR,
             "span.fw-pulldown-item[title='Publish, reject or request changes']",
         ).click()
+        # Design 5 restyled the dialog with an entrance animation; the
+        # element can be found a beat before its text is rendered, so wait
+        # for the log to actually contain the message before asserting.
+        WebDriverWait(self.driver, self.wait_time).until(
+            EC.text_to_be_present_in_element(
+                (By.CSS_SELECTOR, "#submission-dialog"), submission_message
+            )
+        )
         review_message = self.driver.find_element(
             By.CSS_SELECTOR, "#submission-dialog"
         )
@@ -163,6 +171,14 @@ class WebsiteTest(SeleniumHelper, ChannelsLiveServerTestCase):
             By.CSS_SELECTOR,
             "span.fw-pulldown-item[title='Submit for publishing to website']",
         ).click()
+        # Design 5 restyled the dialog with an entrance animation; the
+        # element can be found a beat before its text is rendered, so wait
+        # for the log to actually contain the message before asserting.
+        WebDriverWait(self.driver, self.wait_time).until(
+            EC.text_to_be_present_in_element(
+                (By.CSS_SELECTOR, "#submission-dialog"), submission_message
+            )
+        )
         review_message = self.driver.find_element(
             By.CSS_SELECTOR, "#submission-dialog"
         )
@@ -197,6 +213,14 @@ class WebsiteTest(SeleniumHelper, ChannelsLiveServerTestCase):
             By.CSS_SELECTOR,
             "span.fw-pulldown-item[title='Publish, reject or request changes']",
         ).click()
+        # Design 5 restyled the dialog with an entrance animation; the
+        # element can be found a beat before its text is rendered, so wait
+        # for the log to actually contain the message before asserting.
+        WebDriverWait(self.driver, self.wait_time).until(
+            EC.text_to_be_present_in_element(
+                (By.CSS_SELECTOR, "#submission-dialog"), submission_message
+            )
+        )
         review_message = self.driver.find_element(
             By.CSS_SELECTOR, "#submission-dialog"
         )
@@ -285,6 +309,14 @@ class WebsiteTest(SeleniumHelper, ChannelsLiveServerTestCase):
             By.CSS_SELECTOR,
             "span.fw-pulldown-item[title='Publish, reject or request changes']",
         ).click()
+        # Design 5 restyled the dialog with an entrance animation; the
+        # element can be found a beat before its text is rendered, so wait
+        # for the log to actually contain the message before asserting.
+        WebDriverWait(self.driver, self.wait_time).until(
+            EC.text_to_be_present_in_element(
+                (By.CSS_SELECTOR, "#submission-dialog"), submission_message
+            )
+        )
         review_message = self.driver.find_element(
             By.CSS_SELECTOR, "#submission-dialog"
         )

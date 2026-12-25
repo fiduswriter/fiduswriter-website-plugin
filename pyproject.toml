@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fiduswriter-website"
-version = "4.1.0"
+version = "5.0.0a1"
 description = "A Fidus Writer plugin to allow publishing articles publically directly."
 readme = "README.md"
 license = "AGPL-3.0-or-later"
@@ -27,4 +27,4 @@ dependencies = ["fiduswriter"]
 
 [project.urls]
 homepage = "https://www.fiduswriter.org"
-repository = "https://www.github.com/fiduswriter/fiduswriter-website"
+repository = "https://www.github.com/fiduswriter/fiduswriter-website-plugin"
